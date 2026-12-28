@@ -4,7 +4,7 @@ Per-session switches for DeepSeek Harness plugin tooling.
 
 A DSH bundle plugin that adds a compact switch to the composer toolbar, letting each conversation decide which plugin-contributed model tools are available.
 
-![Per-plugin switch popover](docs/preview.png)
+![Per-plugin switch popover](docs/preview-masked.png)
 
 ## Features
 
@@ -134,7 +134,7 @@ If `coreTools` or `plugins` is omitted, the built-in defaults are used.
 | `cordis.patch.yml` | Bundle patch inserting the `session-plugin-switch` row |
 | `package.json` | Bundle manifest, exports, DSH metadata |
 | `locale/zh.json`, `locale/en.json` | Plugin Manager metadata |
-| `icon.svg`, `docs/preview.png` | Icon and screenshot |
+| `icon.svg`, `docs/preview-masked.png` | Icon and screenshot |
 | `docs/DETAIL.md` | Detailed guide (Chinese) |
 
 ## Development
