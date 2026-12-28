@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Plugin Switch",
+    "description": "Enable or disable plugin tools per conversation: master switch, per-plugin switches, and recognition of all installed plugins.",
+    "detail": "docs/DETAIL.md"
+  }
+}

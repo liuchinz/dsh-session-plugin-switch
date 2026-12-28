@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Plugin Switch",
+    "description": "按对话开启或关闭插件工具：支持总开关、逐插件开关，并识别所有已安装插件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

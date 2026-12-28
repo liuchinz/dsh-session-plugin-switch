@@ -1,0 +1,33 @@
+{
+  "name": "dsh-session-plugin-switch",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "Per-session switches for DeepSeek Harness plugins: master switch, per-plugin switches, and recognition of all installed plugins.",
+  "license": "MIT",
+  "author": "liuchinz",
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "plugin-switch", "session"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liuchinz/dsh-session-plugin-switch.git"
+  },
+  "homepage": "https://github.com/liuchinz/dsh-session-plugin-switch#readme",
+  "bugs": {
+    "url": "https://github.com/liuchinz/dsh-session-plugin-switch/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
