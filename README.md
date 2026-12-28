@@ -1,0 +1,3 @@
+# dsh-session-plugin-switch
+
+Initializing repository...
